@@ -1,0 +1,45 @@
+KUMBAKONAM PORTAL — OVERVIEW & USER GUIDE
+Live Website: https://kumbakonamportal.online
+
+============================================================
+1. WHAT IS KUMBAKONAM PORTAL?
+============================================================
+Kumbakonam Portal is a localized civic and governance web 
+platform built for the residents of Kumbakonam. It brings 
+local services, cultural heritage information, and community 
+issue tracking into one accessible website.
+
+============================================================
+2. HOW TO USE THE PORTAL (FOR CITIZENS)
+============================================================
+
+A. Home Page
+   - Visit https://kumbakonamportal.online to access the main 
+     landing page, local updates, and quick navigation links.
+
+B. Citizen Portal
+   - Log in to view your personalized dashboard.
+   - Track the status of civic issues you have submitted and 
+     view your suggestions in one place.
+
+C. Civic Issues
+   - Browse existing community issues reported in Kumbakonam.
+   - Submit new local issues so they can be reviewed and 
+     addressed by the administration.
+
+D. Services & Directory
+   - Search and browse essential local services, public 
+     resources, and contact directories for Kumbakonam.
+
+E. Heritage & Culture
+   - Explore curated information highlighting Kumbakonam's 
+     temples, landmarks, and local cultural history.
+
+============================================================
+3. FOR ADMINISTRATORS
+============================================================
+- Authorized staff can access the Admin Dashboard to review 
+  submitted civic issues, update statuses, and manage portal 
+  content.
+- Note: Production credentials and backend source code are 
+  kept private for client security.
